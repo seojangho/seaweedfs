@@ -168,7 +168,7 @@ func (b *MessageQueueBroker) assignAndUpload(targetFile string, data []byte) (fi
 			Replication: b.option.DefaultReplication,
 			Collection:  "topics",
 			// TtlSec:      wfs.option.TtlSec,
-			// DiskType:    string(wfs.option.DiskType),
+			DiskType:   "ssd",
 			DataCenter: b.option.DataCenter,
 			Path:       targetFile,
 		},
